@@ -1,0 +1,14 @@
+{
+  "titleid": "PPSA99280",
+  "name": "PSGopher",
+  "kind": "app",
+  "category": "emulators",
+  "description": "Gopher64 (Nintendo 64) as a standalone PS5 title on RADV, with a live N64 mainboard as its library, up to 8x resolution, network shares, USB drives, per-game settings and save states with pictures.",
+  "license": "GPL-3.0-or-later",
+  "author": "Press5elect",
+  "version": "v0.0.1",
+  "source_repo": "https://github.com/Press5elect/PSGopher",
+  "artifact_url": "https://github.com/Press5elect/PSGopher/releases/download/v0.0.1/PSGopher-v0.0.1.zip",
+  "sha256": "abab3db675fe6865e92bb7b0e920fb9d8f4f03007a613d41bf1cf62bb44c114d",
+  "icon_url": "https://raw.githubusercontent.com/Press5elect/PSGopher/v0.0.1/ps5/sce_sys/icon0.png"
+}
